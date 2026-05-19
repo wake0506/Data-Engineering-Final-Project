@@ -1,0 +1,5 @@
+PARTITION PRUNING VERIFICATION LOG
+==================================
+Scenario A (Partitioned by sensor_type) optimizes physical file scans by isolation.
+Scenario B forces full directory scans because 'unit' is not a physical directory boundary.
+Please check terminal console execution plan outputs for full physical comparison.

@@ -1,0 +1,4 @@
+sensor_type,global_mean,global_min,global_max,total_observations
+humidity,62.553120497707916,30.01,94.99,3054
+temperature,34.92958346001823,15.01,94.93,3289
+pressure,1016.6682933413312,980.02,1089.99,3334

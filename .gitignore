@@ -1,0 +1,11 @@
+# 忽略数据湖文件和检查点
+datalake/
+datalake-ckpt/
+/tmp/
+
+# 忽略 Python 缓存和虚拟环境
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
